@@ -1,5 +1,9 @@
 # Ransomware Anomaly Detection project
 
+A Python console application designed to identify ransomware anomalies by parsing Windows Sysmon
+Event Logs using the win32evtlog module, and utilizing an Event ID nominal attribute matrix to facilitate algorithmic
+detection and implemented Matplotlib to create comprehensive data visualization models. Integrated advanced anomaly detection algorithms, using K-Means Clustering, K-NN, and
+LocalOutlierFactor, leading to the development of a custom Dissimilarity String Comparison algorithm. Implemented Python REST APIs using object serialization to optimize model persistence and state management
 
 File structure:
 - Trained models - Contains models that were trainined using four different 
