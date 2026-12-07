@@ -1,5 +1,5 @@
-# Application
-Ransomware Anomaly Detection project
+# Ransomware Anomaly Detection project
+
 
 File structure:
 - Trained models - Contains models that were trainined using four different 
